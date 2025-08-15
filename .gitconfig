@@ -1,0 +1,10 @@
+[user]
+	name = lizardo-andres12
+	email = lizardo.andres12@gmail.com
+[init]
+	defaultBranch = main
+[alias]
+	ch = checkout
+	br = branch
+	cm = commit
+	rb = rebase
