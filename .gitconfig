@@ -8,3 +8,4 @@
 	br = branch
 	cm = commit
 	rb = rebase
+	logo = log --oneline
